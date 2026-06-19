@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620">
+  <defs>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0%" stop-color="#1b2d55"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>
+  </defs>
+  <rect width="1100" height="620" fill="#111827"/>
+  <text x="70" y="70" fill="#fff" font-size="36" font-family="Arial" font-weight="700">System Architecture</text>
+  <g font-family="Arial" font-size="20" font-weight="700">
+    <rect x="70" y="130" width="250" height="100" rx="18" fill="url(#a)" stroke="#7dd3fc" stroke-width="3"/>
+    <text x="105" y="175" fill="#fff">Python Backend</text>
+    <text x="105" y="205" fill="#dffbff" font-size="15">Production logic + QC</text>
+    <rect x="425" y="130" width="250" height="100" rx="18" fill="url(#a)" stroke="#7dd3fc" stroke-width="3"/>
+    <text x="475" y="175" fill="#fff">Tkinter HMI</text>
+    <text x="465" y="205" fill="#dffbff" font-size="15">Operator interface</text>
+    <rect x="780" y="130" width="250" height="100" rx="18" fill="url(#a)" stroke="#7dd3fc" stroke-width="3"/>
+    <text x="815" y="175" fill="#fff">CMMS UI</text>
+    <text x="815" y="205" fill="#dffbff" font-size="15">Maintenance view</text>
+    <rect x="245" y="360" width="250" height="100" rx="18" fill="url(#a)" stroke="#86efac" stroke-width="3"/>
+    <text x="300" y="405" fill="#fff">InfluxDB</text>
+    <text x="285" y="435" fill="#dcfce7" font-size="15">Time-series storage</text>
+    <rect x="605" y="360" width="250" height="100" rx="18" fill="url(#a)" stroke="#86efac" stroke-width="3"/>
+    <text x="675" y="405" fill="#fff">Grafana</text>
+    <text x="655" y="435" fill="#dcfce7" font-size="15">Live dashboard</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="5" fill="none" opacity=".75">
+    <path d="M320 180 H425"/>
+    <path d="M675 180 H780"/>
+    <path d="M195 230 C195 330 310 320 370 360"/>
+    <path d="M550 230 C550 320 430 325 370 360"/>
+    <path d="M495 410 H605"/>
+  </g>
+</svg>

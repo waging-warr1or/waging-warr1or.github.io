@@ -1,0 +1,157 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Drone Production Line | Taym Aouda</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/taym-custom.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+			<header id="header">
+				<h1><a href="index.html">Taym Aouda</a></h1>
+				<nav><a href="#menu">Menu</a></nav>
+			</header>
+
+			<nav id="menu">
+						<div class="inner">
+							<h2>Navigation</h2>
+							<ul class="links">
+								<li><a href="index.html">Home</a></li>
+								<li><a href="drone-production-line.html">Drone Production Line</a></li>
+								<li><a href="https://github.com/waging-warr1or/Advancedprogramming2026">Project Repository</a></li>
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
+
+			<section id="wrapper">
+				<header>
+					<div class="inner">
+						<h2>Drone Production Line</h2>
+						<p>Advanced Programming 2026 project: a smart factory simulation for drone assembly, monitoring, and maintenance.</p>
+						<ul class="actions">
+							<li><a href="https://github.com/waging-warr1or/Advancedprogramming2026" class="button primary icon brands fa-github">View GitHub Repository</a></li>
+							<li><a href="index.html" class="button">Back to Portfolio</a></li>
+						</ul>
+					</div>
+				</header>
+
+				<div class="wrapper">
+					<div class="inner">
+						<div class="split-grid">
+							<div>
+								<h3 class="major">Project Overview</h3>
+								<p>The Drone Production Line is a Python-based manufacturing simulation that models how a drone can be produced in a smart factory. The system builds each drone from five main components: frame, propellers, landing legs, battery, and flight controller.</p>
+								<p>Each component moves through manufacturing, quality control, buffer bins, assembly, final inspection, packaging, and shipping. Defective parts are rejected and recorded, while successful drones continue through the animated production process.</p>
+							</div>
+							<span class="image fit"><img src="images/drone-hero.svg" alt="Drone production line visual" /></span>
+						</div>
+
+						<div class="project-metrics">
+							<div class="metric-card"><strong>5</strong><span>Drone components</span></div>
+							<div class="metric-card"><strong>1000</strong><span>Production target</span></div>
+							<div class="metric-card"><strong>4+</strong><span>Quality checkpoints</span></div>
+							<div class="metric-card"><strong>Live</strong><span>Grafana telemetry</span></div>
+						</div>
+
+						<h3 class="major">Production Line Concept</h3>
+						<ul class="clean-list">
+							<li><strong>Frame production:</strong> creates the main drone body and checks for structural defects.</li>
+							<li><strong>Propeller installation:</strong> prepares propulsion parts and rejects damaged or unbalanced propellers.</li>
+							<li><strong>Landing leg production:</strong> checks stability and rejects bent or incorrect supports.</li>
+							<li><strong>Battery installation:</strong> simulates battery readiness and monitors battery temperature.</li>
+							<li><strong>Flight controller installation:</strong> represents the drone computing and control unit.</li>
+							<li><strong>Final QC and packaging:</strong> verifies the complete drone before shipping.</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="wrapper alt">
+					<div class="inner">
+						<h3 class="major">System Architecture</h3>
+						<span class="image fit"><img src="images/drone-architecture.svg" alt="Drone production architecture diagram" /></span>
+						<p>The project separates the system into clear modules. The backend controls production logic and quality decisions. The HMI visualizes the machine state and operator controls. The telemetry producer sends production data to InfluxDB, while Grafana displays live dashboards. A CMMS interface supports maintenance-related monitoring.</p>
+
+						<section class="features">
+							<article>
+								<h3 class="major">Backend Logic</h3>
+								<p>The backend uses object-oriented Python to represent components, drones, bins, quality control, assembly, rejection reasons, and production statistics.</p>
+							</article>
+							<article>
+								<h3 class="major">Animated HMI</h3>
+								<p>The Tkinter HMI includes Start, Stop, and Reset controls. The production stages light up step by step to show where the drone is in the line.</p>
+							</article>
+							<article>
+								<h3 class="major">InfluxDB + Grafana</h3>
+								<p>Live telemetry is written to InfluxDB and displayed in Grafana panels for production count, defects, battery temperature, yield, and machine state.</p>
+							</article>
+							<article>
+								<h3 class="major">CMMS Maintenance UI</h3>
+								<p>The maintenance interface represents a small CMMS layer for observing equipment condition, maintenance alerts, and factory support information.</p>
+							</article>
+						</section>
+					</div>
+				</div>
+
+				<div class="wrapper" id="tools">
+					<div class="inner">
+						<h3 class="major">Tools Used</h3>
+						<div class="tech-grid">
+							<span>Python</span>
+							<span>Tkinter</span>
+							<span>Docker</span>
+							<span>InfluxDB</span>
+							<span>Grafana</span>
+							<span>GitHub</span>
+							<span>Git</span>
+							<span>VS Code</span>
+							<span>HTML / CSS</span>
+						</div>
+
+						<h3 class="major" style="margin-top: 2.5rem;">AI Usage</h3>
+						<p>AI tools were used to support code generation, debugging, UI improvement, documentation wording, and project structure planning. The generated outputs were reviewed, corrected, tested, and manually integrated into the final project. This helped speed up development while still requiring understanding, testing, and correction of the final implementation.</p>
+
+						<h3 class="major">Requirements Covered</h3>
+						<ul class="clean-list">
+							<li><strong>Backend:</strong> Python production logic clearly marks defective drones and records the rejection reason.</li>
+							<li><strong>Frontend / HMI:</strong> The operator interface includes Start, Stop, Reset, machine state display, counters, alarms, and animation.</li>
+							<li><strong>Database:</strong> InfluxDB stores time-series production telemetry.</li>
+							<li><strong>Dashboard:</strong> Grafana displays live production metrics and machine state panels.</li>
+							<li><strong>Documentation:</strong> The website describes the project, tools, architecture, AI usage, and source repository.</li>
+						</ul>
+
+						<ul class="actions">
+							<li><a href="https://github.com/waging-warr1or/Advancedprogramming2026" class="button primary icon brands fa-github">Open Source Code Repository</a></li>
+							<li><a href="index.html" class="button">Return to Portfolio</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section id="footer">
+						<div class="inner">
+							<h2 class="major">Contact & Submission Links</h2>
+							<p>This portfolio presents my Advanced Programming production line project and links directly to the GitHub repository used for development and version control.</p>
+							<ul class="contact">
+								<li class="icon solid fa-user">Taym Aouda</li>
+								<li class="icon solid fa-graduation-cap">Mechatronics Student</li>
+								<li class="icon brands fa-github"><a href="https://github.com/waging-warr1or/Advancedprogramming2026">Advancedprogramming2026 Repository</a></li>
+								<li class="icon solid fa-globe"><a href="https://waging-warr1or.github.io">Portfolio Website</a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Taym Aouda. All rights reserved.</li><li>Design based on HTML5 UP Solid State.</li>
+							</ul>
+						</div>
+					</section>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+	</body>
+</html>

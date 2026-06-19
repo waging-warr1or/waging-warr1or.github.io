@@ -1,0 +1,114 @@
+
+/* Taym Aouda portfolio custom styling */
+:root {
+  --taym-cyan: #65e6ff;
+  --taym-green: #58ffa8;
+  --taym-blue: #213a66;
+  --taym-dark: #101827;
+}
+
+#banner {
+  background-image: linear-gradient(135deg, rgba(10,18,34,.92), rgba(28,58,102,.84)), url("../../images/drone-hero.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+#banner .logo .icon {
+  color: var(--taym-green);
+}
+
+.taym-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin: 1.5rem 0 0 0;
+}
+
+.taym-badge {
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  padding: .45rem .8rem;
+  background: rgba(255,255,255,.07);
+  font-size: .8rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.project-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.metric-card {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.metric-card strong {
+  display: block;
+  font-size: 1.75rem;
+  color: var(--taym-green);
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.clean-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.clean-list li {
+  margin: .6rem 0;
+  padding-left: 1.6rem;
+  position: relative;
+}
+
+.clean-list li:before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--taym-cyan);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.tech-grid span {
+  display: block;
+  background: rgba(101,230,255,.08);
+  border: 1px solid rgba(101,230,255,.25);
+  padding: .85rem;
+  border-radius: .75rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.project-card-accent {
+  border-top: 3px solid var(--taym-green);
+}
+
+.image.engineering {
+  background: linear-gradient(135deg, #17213b, #0f766e);
+}
+
+.image.engineering img {
+  object-fit: cover;
+}
+
+@media screen and (max-width: 980px) {
+  .project-metrics, .tech-grid, .split-grid {
+    grid-template-columns: 1fr;
+  }
+}
